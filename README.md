@@ -34,6 +34,11 @@
 
 ### 📫 Reach me
 
-<a href="https://www.linkedin.com/in/aditya-ravi-630665192/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="36" /></a>
+<a href="https://www.linkedin.com/in/aditya-ravi-630665192/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Aditya%20Ravi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Aditya Ravi on LinkedIn" /></a>
+
+### 🌐 Padhivon
+
+<a href="https://www.instagram.com/padhivon/" target="_blank"><img src="https://img.shields.io/badge/Instagram-@padhivon-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Padhivon on Instagram" /></a>
+<a href="https://www.linkedin.com/company/padhivon" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Padhivon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Padhivon on LinkedIn" /></a>
 
 <p align="center"><i>Building things at the intersection of science, software, and AI.</i></p>
